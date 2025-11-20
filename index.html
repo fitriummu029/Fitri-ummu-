@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portofolio Pribadi</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <div class="container nav-container">
+      <a href="#" class="brand">PortofolioKu</a>
+      <ul class="nav-links">
+        <li><a href="#hero">Beranda</a></li>
+        <li><a href="#about">Tentang Saya</a></li>
+        <li><a href="#skills">Keahlian</a></li>
+        <li><a href="#projects">Projek</a></li>
+        <li><a href="#contact">Kontak</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero-section">
+    <div class="container hero-content">
+      <h1>Halo, Saya <span class="highlight">Fitri ummu zachroh</span></h1>
+      <p>Web Developer | UI/UX Enthusiast | Tech Learner</p>
+      <a href="#projects" class="cta-btn">Lihat Projek</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about-section">
+    <div class="container about-content">
+      <img src="profile.jpg" alt="Foto Profil" class="profile-img">
+      <div>
+        <h2>Tentang Saya</h2>
+        <p>
+          "Saya adalah mahasiswi aktif dari Universitas Komputama yang berorientasi pada detail, menggabungkan minat mendalam dalam menggambar dan mewarnai dengan keterampilan praktis yang kuat dari dunia kerja. Saya memiliki pengalaman berharga sebagai Kasir sekaligus Administrator di koperasi universitas, di mana saya teruji mampu mengelola transaksi keuangan harian, membukukan catatan, dan menjalankan tugas administrasi dengan ketelitian tinggi. Dengan komitmen pada efisiensi digital, saya juga antusias dalam menguasai dan memanfaatkan perangkat lunak perkantoran seperti Microsoft Word untuk menghasilkan dokumen yang profesional, siap membawa perpaduan unik antara kreativitas, ketepatan operasional, dan keahlian administrasi ke lingkungan kerja yang baru."
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills-section">
+    <div class="container">
+      <h2>Keahlian</h2>
+      <div class="skills-list">
+        <div class="skill">
+          <span>HTML5</span>
+          <div class="progress-bar"><div class="progress" style="width: 90%"></div></div>
+        </div>
+        <div class="skill">
+          <span>CSS3</span>
+          <div class="progress-bar"><div class="progress" style="width: 85%"></div></div>
+        </div>
+        <div class="skill">
+          <span>JavaScript</span>
+          <div class="progress-bar"><div class="progress" style="width: 80%"></div></div>
+        </div>
+        <div class="skill">
+          <span>UI/UX</span>
+          <div class="progress-bar"><div class="progress" style="width: 70%"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects-section">
+    <div class="container">
+      <h2>Projek</h2>
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">Semua</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="design">Desain</button>
+      </div>
+      <div class="projects-grid">
+        <!-- Contoh project card -->
+        <div class="project-card" data-category="web">
+          <img src="project1.jpg" alt="Project 1">
+          <h3>Website Toko Online</h3>
+          <button class="detail-btn">Detail</button>
+        </div>
+        <div class="project-card" data-category="design">
+          <img src="project2.jpg" alt="Project 2">
+          <h3>UI App Keuangan</h3>
+          <button class="detail-btn">Detail</button>
+        </div>
+        <!-- Tambah lagi sesuai kebutuhan -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal Project Details -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <div id="modal-detail">
+        <!-- Detail project akan muncul di sini -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <h2>Kontak</h2>
+      <form id="contactForm" novalidate>
+        <div class="form-group">
+          <label for="name">Nama</label>
+          <input type="text" id="name" name="name" required>
+          <small class="error-msg"></small>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+          <small class="error-msg"></small>
+        </div>
+        <div class="form-group">
+          <label for="message">Pesan</label>
+          <textarea id="message" name="message" required></textarea>
+          <small class="error-msg"></small>
+        </div>
+        <button type="submit" class="cta-btn">Kirim</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>© 2025 Fitri.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
